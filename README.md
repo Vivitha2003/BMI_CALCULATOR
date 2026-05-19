@@ -1,28 +1,19 @@
-# BMI Calculator
+**BMI Calculator**
 
-A simple BMI (Body Mass Index) calculator in vanilla JS.
+A simple and responsive BMI (Body Mass Index) Calculator built using HTML, CSS, and JavaScript.
+This project allows users to calculate their BMI based on weight and height inputs and displays the health category instantly.
 
-### Features
+**Technologies Used**
 
-- [x] Calculate BMI by weight (in kg) and height (in cm).
-- [x] Interpret the calculated BMI.
-- [x] Visualize the interpretation with a color-coded BMI scale.
+1.HTML5
+2.CSS3
+3.JavaScript (DOM Manipulation & Event Handling)
 
-### BMI Categories
 
-The BMI value is interpreted into the following categories:
-
-- Underweight: BMI < 18.5
-- Healthy: 18.5 ≤ BMI < 24.9
-- Overweight: 24.9 ≤ BMI < 29.9
-- Obese: BMI ≥ 30
-
-### Screenshots
-
-![BMI Calculator](https://raw.githubusercontent.com/refinedguides/bmi-calculator/main/screenshot.png)
-
-### Support Me
-
-If you'd like to support me, consider buying me a coffee. Thanks!
-
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/refinedguides)
+**Steps:**
+Enter weight in kilograms
+Enter height in centimeters
+Click the Submit button
+The app calculates and displays:
+BMI score
+Health category
