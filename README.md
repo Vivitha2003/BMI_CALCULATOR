@@ -11,9 +11,9 @@ This project allows users to calculate their BMI based on weight and height inpu
 
 
 **Steps:**
-Enter weight in kilograms
-Enter height in centimeters
-Click the Submit button
+Enter weight in kilograms,
+Enter height in centimeters,
+Click the Submit button,
 The app calculates and displays:
 BMI score
 Health category
